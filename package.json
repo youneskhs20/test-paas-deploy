@@ -1,0 +1,15 @@
+{
+  "name": "arad-paas-test-deploy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Minimal Node.js service for testing the Arad PaaS deployment flow",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20 <23"
+  },
+  "license": "UNLICENSED"
+}
